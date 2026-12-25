@@ -87,7 +87,7 @@
       "boutquin.optionpricing.analytics": {
         "type": "Project",
         "dependencies": {
-          "Boutquin.Numerics": "[2.0.0, 2.0.0]",
+          "Boutquin.Numerics": "[2.1.0, 2.1.0]",
           "Boutquin.OptionPricing.Abstractions": "[1.0.0, )",
           "Boutquin.OptionPricing.Domain": "[1.0.0, )"
         }
@@ -95,7 +95,7 @@
       "boutquin.optionpricing.calibration": {
         "type": "Project",
         "dependencies": {
-          "Boutquin.Numerics": "[2.0.0, 2.0.0]",
+          "Boutquin.Numerics": "[2.1.0, 2.1.0]",
           "Boutquin.OptionPricing.Abstractions": "[1.0.0, )",
           "Boutquin.OptionPricing.Analytics": "[1.0.0, )",
           "Boutquin.OptionPricing.Domain": "[1.0.0, )",
@@ -116,7 +116,7 @@
         "type": "Project",
         "dependencies": {
           "Boutquin.Curves.Abstractions": "[3.0.0, 3.0.0]",
-          "Boutquin.Numerics": "[2.0.0, 2.0.0]",
+          "Boutquin.Numerics": "[2.1.0, 2.1.0]",
           "Boutquin.OptionPricing.Abstractions": "[1.0.0, )",
           "Boutquin.OptionPricing.Domain": "[1.0.0, )"
         }
@@ -171,9 +171,9 @@
       },
       "Boutquin.Numerics": {
         "type": "CentralTransitive",
-        "requested": "[2.0.0, 2.0.0]",
-        "resolved": "2.0.0",
-        "contentHash": "v+JJIdYniXIaqCyzzC4rkqU+mFTfISamCr/benuoW8TjeiP4vXVNtrWE+Jt2sFym14OYiRyv6cMPFQ1kVcq3Dw=="
+        "requested": "[2.1.0, 2.1.0]",
+        "resolved": "2.1.0",
+        "contentHash": "efIQQPmGlisvWTjaW28BJoutiMbl77C3x1rIjeRSzBuC98VAZD1MCFKZZ23LSY2EkzgFcK2LPNWrwKL++zJ2QQ=="
       },
       "TestableIO.System.IO.Abstractions": {
         "type": "CentralTransitive",
@@ -277,7 +277,7 @@
       "boutquin.optionpricing.analytics": {
         "type": "Project",
         "dependencies": {
-          "Boutquin.Numerics": "[2.0.0, 2.0.0]",
+          "Boutquin.Numerics": "[2.1.0, 2.1.0]",
           "Boutquin.OptionPricing.Abstractions": "[1.0.0, )",
           "Boutquin.OptionPricing.Domain": "[1.0.0, )"
         }
@@ -285,7 +285,7 @@
       "boutquin.optionpricing.calibration": {
         "type": "Project",
         "dependencies": {
-          "Boutquin.Numerics": "[2.0.0, 2.0.0]",
+          "Boutquin.Numerics": "[2.1.0, 2.1.0]",
           "Boutquin.OptionPricing.Abstractions": "[1.0.0, )",
           "Boutquin.OptionPricing.Analytics": "[1.0.0, )",
           "Boutquin.OptionPricing.Domain": "[1.0.0, )",
@@ -306,7 +306,7 @@
         "type": "Project",
         "dependencies": {
           "Boutquin.Curves.Abstractions": "[3.0.0, 3.0.0]",
-          "Boutquin.Numerics": "[2.0.0, 2.0.0]",
+          "Boutquin.Numerics": "[2.1.0, 2.1.0]",
           "Boutquin.OptionPricing.Abstractions": "[1.0.0, )",
           "Boutquin.OptionPricing.Domain": "[1.0.0, )"
         }
@@ -361,9 +361,9 @@
       },
       "Boutquin.Numerics": {
         "type": "CentralTransitive",
-        "requested": "[2.0.0, 2.0.0]",
-        "resolved": "2.0.0",
-        "contentHash": "v+JJIdYniXIaqCyzzC4rkqU+mFTfISamCr/benuoW8TjeiP4vXVNtrWE+Jt2sFym14OYiRyv6cMPFQ1kVcq3Dw=="
+        "requested": "[2.1.0, 2.1.0]",
+        "resolved": "2.1.0",
+        "contentHash": "efIQQPmGlisvWTjaW28BJoutiMbl77C3x1rIjeRSzBuC98VAZD1MCFKZZ23LSY2EkzgFcK2LPNWrwKL++zJ2QQ=="
       },
       "TestableIO.System.IO.Abstractions": {
         "type": "CentralTransitive",
