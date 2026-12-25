@@ -9,7 +9,7 @@
     <PackageVersion Include="MinVer" Version="8.0.0" />
     <PackageVersion Include="BenchmarkDotNet" Version="0.15.8" />
     <PackageVersion Include="Boutquin.Domain" Version="[1.0.1]" />
-    <PackageVersion Include="Boutquin.Numerics" Version="[2.0.0]" />
+    <PackageVersion Include="Boutquin.Numerics" Version="[2.1.0]" />
     <PackageVersion Include="Boutquin.Curves.Abstractions" Version="[3.0.0]" />
     <PackageVersion Include="Boutquin.Curves.Core" Version="[3.0.0]" />
     <PackageVersion Include="Boutquin.Curves.Bootstrap" Version="[3.0.0]" />
